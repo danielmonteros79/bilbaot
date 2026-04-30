@@ -1,0 +1,295 @@
+a:link {
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+a:visited {
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+a:hover {
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+a:active {
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+a.negro12:link {
+	color:#000000;
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+a.negro12:visited {
+	color:#000000;
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+a.negro12:hover {
+	color:#000000;
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+a.negro12:active {
+	color:#000000;
+	text-decoration:none;
+	font-weight: bold;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+a.blanco11_linea:link {
+	color:#FFFFFF;
+	text-decoration:underline;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.blanco11_linea:visited {
+	color:#FFFFFF;
+	text-decoration:underline;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.blanco11_linea:hover {
+	color:#FFFFFF;
+	text-decoration:underline;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.blanco11_linea:active {
+	color:#FFFFFF;
+	text-decoration:underline;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.grisrojo11:link {
+	color:#BEA297;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.grisrojo11:visited {
+	color:#BEA297;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.grisrojo11:hover {
+	color:#FFFFFF;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.grisrojo11:active {
+	color:#BEA297;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+a.negro11:link {
+	color:#000000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.negro11:visited {
+	color:#000000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.negro11:hover {
+	color:#000000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.negro11:active {
+	color:#000000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.guinda11:link {
+	color:#660000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.guinda11:visited {
+	color:#660000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.guinda11:hover {
+	color:#FF0000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+a.guinda11:active {
+	color:#660000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+}
+.logo_blanco{
+	color:#FFFFFF;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 20px;
+	letter-spacing: 5px;
+}
+.logo_negro{
+	color:#000000;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 20px;
+	letter-spacing: 5px;
+}
+.blanco_11{
+	color:#FFFFFF;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+.blanco_21{
+	color:#FFFFFF;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 20px;
+	font-weight: bold;
+}
+.guinda_11{
+	color:#660000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+.guinda_12{
+	color:#660000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+}
+.guinda_18{
+	color:#660000;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 18px;
+	line-height: 90%;
+	font-weight: bold;
+}
+.rojo_11{
+	color:#FF0000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: bold;
+	line-height: 93%;
+}
+.grisrojo_11{
+	color:#BEA297;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	font-weight: normal;
+}
+.negro_12{
+	color:#000000;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 12px;
+}
+.negro_17{
+	color:#000000;
+	font-family: Times New Roman, Times, serif;
+	font-size: 17px;
+	font-weight: bold;
+}
+input {
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	color: #000000;
+	height: 15px;
+	border: 1px solid #FF0000;
+}
+.botones {
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	background-color: #7A2920;
+	border: 1px solid #7A2920;
+	text-align: center;
+	vertical-align: middle;
+	background-position: center center;
+	
+}
+textarea {
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	color: #000000;
+	border: 1px solid #FF0000;
+	display: table;
+	scrollbar-highlight-color: #FFFFFF; scrollbar-3dlight-color: #FF0000; scrollbar-darkshadow-color: #7A2920; scrollbar-track-color: #7A2920; scrollbar-face-color: #FF0000; scrollbar-arrow-color: #FFFFFF;
+}
+
+a.menu {
+	font-size : 12px;
+	font-family : Times New Roman, Times, serif;
+	color : #FFFFFF;
+	text-decoration : none;
+	font-weight:bold;
+	display : block;
+	background : #C01115;
+	padding: 4px;
+}
+a.menu:Hover  {
+	font-size : 12px;
+	font-family : Times New Roman, Times, serif;
+	text-decoration : none;
+	color : #881415;
+	font-weight:bold;
+	display : block;
+	background : #ffffff;
+	padding: 4px;
+}
+.navegacion{
+	color:#C01115;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 11px;
+	vertical-align: bottom;
+	letter-spacing: 1px;
+}
+.paginado{
+	color:#C01115;
+	text-decoration:none;
+	font-family: Times New Roman, Times, serif;
+	font-size: 10px;
+	letter-spacing: 1px;
+}
+select,option {
+	background:#EBEBEB;
+	color:#000000;
+	border: 1px solid #C01115;
+	font-size:11px;
+}

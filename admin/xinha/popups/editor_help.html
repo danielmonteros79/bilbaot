@@ -1,0 +1,90 @@
+<html>
+ <head>
+  <title>AYUDA</title>
+  <script type="text/javascript" src="popup.js"></script>
+  <link rel="stylesheet" type="text/css" href="popup.css" />
+
+<script type="text/javascript">
+HTMLArea = window.opener.HTMLArea;
+function Init() {
+  __dlg_translate('HTMLArea');
+  __dlg_init();
+  window.resizeTo(400, 420);
+}
+
+
+function onCancel() {
+  __dlg_close(null);
+  return false;
+}
+
+</script>
+</head>
+
+<body class="dialog" onLoad="Init()">
+<div class="title">AYUDA</div>
+<table width="100%" style="background: white none repeat scroll 0%;">
+  <thead style="border: 1px solid gray; background: silver none repeat scroll 0%;">
+  <tr>
+    <th colspan="2"> 
+      <span style="text-align:center">Teclas r&aacute;pidas de teclado </span></th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>INTRO</td>
+    <td><span>nuevo p&aacute;rrafo </span>(&lt;P&gt;)</td>
+  </tr>
+  <tr>
+    <td>MAYUSCULAS-INTRO</td>
+    <td>insertar salto de l&iacute;nea (&lt;BR&gt;)</td>
+  </tr>
+  <tr><td>CTRL-A</td>
+  <td><span>Seleccionar Todo </span></td>
+  </tr>
+  <tr><td>CTRL-B</td>
+  <td><span>Negrita</span></td>
+  </tr>
+  <tr><td>CTRL-I</td>
+  <td><span>Italica</span></td>
+  </tr>
+  <tr><td>CTRL-U</td>
+  <td><span>Subrayado</span></td>
+  </tr>
+  <tr><td>CTRL-S</td>
+  <td>Tachado</td>
+  </tr>
+  <tr><td>CTRL-L</td>
+  <td><span>Justificar Izquierda </span></td>
+  </tr>
+  <tr><td>CTRL-E</td>
+  <td><span>Justificar Centro </span></td>
+  </tr>
+  <tr><td>CTRL-R</td>
+  <td><span>Justificar Derecha </span></td>
+  </tr>
+  <tr><td>CTRL-J</td>
+  <td><span>Justificado Total </span></td>
+  </tr>
+  <tr><td>CTRL-Z</td>
+  <td><span>Deshacer</span></td>
+  </tr>
+  <tr><td>CTRL-Y</td>
+  <td><span>Rehacer</span></td>
+  </tr>
+  <tr><td>CTRL-X</td>
+    <td><span>Cortar Seleccion</span></td>
+  </tr>
+  <tr><td>CTRL-C</td>
+    <td><span>Copiar Seleccion</span></td>
+  </tr>
+  <tr><td>CTRL-V</td>
+    <td><span>Pegar</span></td>
+  </tr>
+  </tbody>
+</table>
+<div id="buttons">
+  <button type="button" name="cancel" onClick="return onCancel();">Cerrar</button>
+</div>
+</body>
+</html>
